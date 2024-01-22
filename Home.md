@@ -1,7 +1,11 @@
-Welcome to the waste-food-website wiki!
+# Welcome to the waste-food-website wiki!
 
-A brief description of the association
-The Hamezaveh is a sustainable consumer collective in Jerusalem. Every month They organise an event to Buy legumes by weight without polluting packaging, at cheap prices and in a good atmosphere.
+## A brief description of the association
 
-The purpose of the project
-In the event the staff spend a lot of time and energy dealing with the customer money transaction and order, that causes the event to feel unorganised and hard to manage. Therefore they are reaching to us to develop a technological (by website) solution that will solve their problems.
+In 2021, about 37% of the food in Israel worth NIS 21.3 billion was thrown into the trash, about half of which is edible. ( Calcalist 14.11.22 ) This also harms land, water and greenhouse gas emissions, as well as in the various religions it is explained that it is forbidden to throw food that is fit for consumption into the trash.
+Our project deals with saving food in Israel and is intended to reduce as much as possible the throwing of edible food into the trash, we would like to build a website and an application that will serve as a platform for saving wasted food.
+
+## The purpose of the project
+
+The platform that will be built will be a social network dedicated only to saving food, it will be possible to publish posts with a picture and description of food and the possibility to share location and contact information, and those who want to take the food can contact the publisher of the post or go to the location that was published in it. The system will encourage the people who deliver food in the form of tags or in the form of a rating and month/year excellence.
+The platform will be adapted to the target audience (18-60 years old), and will be designed and characterized for them.
