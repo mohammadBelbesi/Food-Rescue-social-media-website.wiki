@@ -14,14 +14,14 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 ### Functional requirements
 1. The user will be able to create an account.
-2. The user will be able to log into the account.
-3. The user can publish a post.
-4. The user can see his posts.
-5. The user can edit his post.
-6. The user can see posts of other users
-7. The user can see the profiles of other users
-8. The user can see the map of the people who advertise
-9. The user can send a message to the advertiser 
+1. The user will be able to log into the account.
+1. The user can publish a post.
+1. The user can see his posts.
+1. The user can edit his post.
+1. The user can see posts of other users.
+1. The user can see the profiles of other users.
+1. The user can see the map of the people who advertise.
+1. The user can send a message to the advertiser.
 
 
 ### Non functional requirements
