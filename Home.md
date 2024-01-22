@@ -25,7 +25,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 
 ### Non functional requirements
-1.      The website is available 24/7.
-2.      The site supports three languages which are Arabic/Hebrew/English.
-3.      The site supports dark mode.
-4.      The site is intended for ages 18 to 65.
+1. The website is available 24/7.
+1. The site supports three languages which are Arabic/Hebrew/English.
+1. The site supports dark mode.
+1. The site is intended for ages 18 to 65.
