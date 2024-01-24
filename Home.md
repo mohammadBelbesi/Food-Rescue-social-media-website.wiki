@@ -25,11 +25,13 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 1. The user can Rate the advertiser.
 1. The user can Rate the food.
 1. The user can earn points on food advertising Posts.
-[waste-food-diagram.pdf](https://github.com/mohammadBelbesi/waste-food-website/files/14043591/waste-food-diagram.pdf)
-
 
 ### Non functional requirements
 1. The website is available 24/7.
 1. The site supports three languages which are Arabic/Hebrew/English.
 1. The site supports dark mode.
 1. The site is intended for ages 18 to 65.
+
+[waste-food-diagram.pdf]
+![waste-food-diagram](https://github.com/mohammadBelbesi/waste-food-website/assets/118477016/63bc8ff4-bb47-4522-92d0-fd33255a7217)
+(https://github.com/mohammadBelbesi/waste-food-website/files/14043591/waste-food-diagram.pdf)
