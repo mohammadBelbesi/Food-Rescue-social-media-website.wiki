@@ -1,4 +1,4 @@
-# Welcome to the waste-food-website wiki!
+Welcome to the waste-food-website wiki!
 # introduction to our project
 ## A brief description of the problem
 In 2021, about 37% of the food in Israel worth NIS 21.3 billion was thrown into the trash, about half of which is edible.
@@ -33,5 +33,5 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 1. The site is intended for ages 18 to 65.
 
 ## System Design Specifications (SDS)
-### [waste-food-diagram.pdf](https://github.com/mohammadBelbesi/waste-food-website/files/14043627/waste-food-diagram.pdf)
+### [waste-food-UML-diagram pdf](https://github.com/mohammadBelbesi/waste-food-website/files/14043627/waste-food-diagram.pdf)
 ![waste-food-diagram](https://github.com/mohammadBelbesi/waste-food-website/assets/118477016/63bc8ff4-bb47-4522-92d0-fd33255a7217)
