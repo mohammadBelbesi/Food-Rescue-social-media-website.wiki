@@ -66,7 +66,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 | Name | View Profiles|
 | --- | --- |
-| Brief Description | The actor views profiles of other users on a food-sharing social media platform to learn more about them. |
+| Brief Description | The actor views profiles of other users in the platform to know more about them. |
 | Actors | Advertiser User |
 | Preconditions | The user is registered and logged into the food-sharing platform. |
 | Basic Flow | *1.* The user view posts by navigates and scrolling down. <br> *2.* The user choose to view the user profile of a specific post owner. <br> *3.* The user click on the profile picture of the post owner. <br> *4.* The system displays information about the selected user, such as their bio, posts, and sharing history. |
