@@ -22,7 +22,9 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 1. The user can see the profiles of other users.
 1. The user can see the map of the people who advertise.
 1. The user can send a message to the advertiser.
-
+1. The user can Rate the advertiser.
+1. The user can Rate the food.
+1. The user can earn points on food advertising Posts.
 
 ### Non functional requirements
 1. The website is available 24/7.
