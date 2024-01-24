@@ -48,7 +48,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 | Name | Share a Post|
 | --- | --- |
-| Brief Description | The  Advertiser User shares a post on the platform. |
+| Brief Description | The  Advertiser User shares a post in the platform. |
 | Actors | Advertiser User|
 | Preconditions | The Advertiser User already has an account |
 | Basic Flow | *1.* The Advertiser User chooses to log in to their account on the platform. <br> *2.* The Advertiser User enters their email and password. <br> *3.* The system validates the entered email and password. <br> *4.* Upon successful validation, the system enables the user to access their account. <br> *5.* The Advertiser User enters their account on the platform. <br> *6.* The Advertiser User choose to share a post by clicking on share button. <br> *7.* The Advertiser User upload a pictures for the food that he want to share. <br> *8.* The Advertiser User choose from the check boxes the information's he want to share on the platform. <br> *9.* The Advertiser User click on save and share. |
