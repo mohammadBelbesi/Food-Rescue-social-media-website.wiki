@@ -48,12 +48,12 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 | Name | Share a Post|
 | --- | --- |
-| Brief Description | The  Advertiser User shares a post on waste-food platform. |
+| Brief Description | The  Advertiser User shares a post on the platform. |
 | Actors | Advertiser User|
 | Preconditions | The Advertiser User already has an account |
-| Basic Flow | *1.* The user chooses to log in to their account on the food-sharing platform. <br> *2.* The user enters their email and password. <br> *3.* The system validates the entered email and password. <br> *4.* Upon successful validation, the system enables the user to access their account. <br> *5.* The user enters their account on the food-sharing platform. |
-| Exception Flow | *3a.* The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
-| Postcondition | The actor enters his account |
+| Basic Flow | *1.* The Advertiser User chooses to log in to their account on the platform. <br> *2.* The Advertiser User enters their email and password. <br> *3.* The system validates the entered email and password. <br> *4.* Upon successful validation, the system enables the user to access their account. <br> *5.* The user enters their account on the platform. <br> *6.* The user choose to share a post by clicking on share button. <br> *7.* The user upload a pictures for the food that he want to share. <br> *8.* The user choose from the check boxes the informations he want to share with the other users. <br> *9.* The user click on save and share. |
+| Exception Flow | *9a.* The actor didn't upload pictures for the food <br> -The system informs the actor and doesn’t allow the actor to share the post|
+| Postcondition | The actor see his post in home page and in his profile page|
 
 | Name | Login|
 | --- | --- |
