@@ -51,24 +51,24 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Brief Description | The  Advertiser User shares a post on the platform. |
 | Actors | Advertiser User|
 | Preconditions | The Advertiser User already has an account |
-| Basic Flow | *1.* The Advertiser User chooses to log in to their account on the platform. <br> *2.* The Advertiser User enters their email and password. <br> *3.* The system validates the entered email and password. <br> *4.* Upon successful validation, the system enables the user to access their account. <br> *5.* The user enters their account on the platform. <br> *6.* The user choose to share a post by clicking on share button. <br> *7.* The user upload a pictures for the food that he want to share. <br> *8.* The user choose from the check boxes the informations he want to share with the other users. <br> *9.* The user click on save and share. |
-| Exception Flow | *9a.* The actor didn't upload pictures for the food <br> -The system informs the actor and doesn’t allow the actor to share the post|
-| Postcondition | The actor see his post in home page and in his profile page|
+| Basic Flow | *1.* The Advertiser User chooses to log in to their account on the platform. <br> *2.* The Advertiser User enters their email and password. <br> *3.* The system validates the entered email and password. <br> *4.* Upon successful validation, the system enables the user to access their account. <br> *5.* The Advertiser User enters their account on the platform. <br> *6.* The Advertiser User choose to share a post by clicking on share button. <br> *7.* The Advertiser User upload a pictures for the food that he want to share. <br> *8.* The Advertiser User choose from the check boxes the informations he want to share on the platform. <br> *9.* The Advertiser User click on save and share. |
+| Exception Flow | *9a.* The Advertiser User didn't upload pictures for the food <br> -The system informs the Advertiser User and doesn’t allow him to share the post|
+| Postcondition | The Advertiser User can see his post in home page and in his profile page|
 
 | Name | Login|
 | --- | --- |
-| Brief Description | The actor logs in to his account |
-| Actors | Admin, Advertiser User|
-| Preconditions | The actor already has an account |
-| Basic Flow | *1.* The actor chooses to log in to his account <br> *2.* The actor enters his mail and password <br> *3.* The system validates the mail and password<br> *4.* The system enables the user to enter his account <br>*5.* The actor enters his account |
-| Exception Flow | *3a.* The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
-| Postcondition | The actor enters his account |
+| Brief Description | The actor views posts on the platform to discover available sharing food. |
+| Actors | Advertiser User|
+| Preconditions | The Advertiser User already logged into his account |
+| Basic Flow | *1.* The user navigates to the "View Posts" section in the platform. <br> *2.* The system retrieves and displays a feed of posts containing information about available surplus food. <br> *3.* The user scrolls through the posts to browse available food options. <br> *4.* The user clicks on a specific post to view detailed information about the surplus food. <br> *5.* The system displays detailed information about the selected surplus food item. |
+| Exception Flow | *2a.* If the user is not logged in, prompt them to log in before allowing access to the "View Posts" section. <br> *4a.* If there are technical issues (e.g., server error), notify the user and provide guidance. |
+| Postcondition | The user successfully views a feed of posts containing information about surplus food items in the platform. The user can also access detailed information about specific surplus food items. |
 
-| Name | Login|
+| Name | View Profiles|
 | --- | --- |
-| Brief Description | The actor logs in to his account |
-| Actors | Admin, Advertiser User|
-| Preconditions | The actor already has an account |
-| Basic Flow | *1.* The actor chooses to log in to his account <br> *2.* The actor enters his mail and password <br> *3.* The system validates the mail and password<br> *4.* The system enables the user to enter his account <br>*5.* The actor enters his account |
-| Exception Flow | *3a.* The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
-| Postcondition | The actor enters his account |
+| Brief Description | The actor views profiles of other users on a food-sharing social media platform to learn more about them. |
+| Actors | Advertiser User|
+| Preconditions | The user is registered and logged into the food-sharing platform. |
+| Basic Flow | *1.* The user view posts by navigates and scrolling down. <br> *2.* The user choose to view the user profile of a specific post owner. <br> *3.* The user click on the profile picture of the post owner. <br> *4.* The system displays information about the selected user, such as their bio, posts, and sharing history. |
+| Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "View Profiles" section. <br> |
+| Postcondition | The user successfully views profiles of other users in the platform, gaining insights into their activities, posts, and sharing history. |
