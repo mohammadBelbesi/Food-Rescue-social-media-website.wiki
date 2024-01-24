@@ -33,5 +33,15 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 1. The site is intended for ages 18 to 65.
 
 ## System Design Specifications (SDS)
-### [waste-food-UML-diagram pdf](https://github.com/mohammadBelbesi/waste-food-website/files/14043627/waste-food-diagram.pdf)
+### [waste-food-UML-diagram](https://github.com/mohammadBelbesi/waste-food-website/files/14043627/waste-food-diagram.pdf)
 ![waste-food-diagram](https://github.com/mohammadBelbesi/waste-food-website/assets/118477016/63bc8ff4-bb47-4522-92d0-fd33255a7217)
+### Use Case Templets
+ 
+| Name | Login|
+| --- | --- |
+| Brief Description | The actor logs in to his account |
+| Actors | Staff member, User |
+| Preconditions | The actor already has an account |
+| Basic Flow | *1.* The actor chooses to log in to his account <br> *2.* The actor enters his username and password <br> *3.* The system validates the username and password<br> *4.* The system enables the user to enter his account <br>*5.* The actor enters his account |
+| Exception Flow | *3a.* The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
+| Postcondition | The actor enters his account | 
