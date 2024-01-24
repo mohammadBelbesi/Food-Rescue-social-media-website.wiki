@@ -40,8 +40,35 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Name | Login|
 | --- | --- |
 | Brief Description | The actor logs in to his account |
-| Actors | Staff member, User |
+| Actors | Admin, Advertiser User|
 | Preconditions | The actor already has an account |
-| Basic Flow | *1.* The actor chooses to log in to his account <br> *2.* The actor enters his username and password <br> *3.* The system validates the username and password<br> *4.* The system enables the user to enter his account <br>*5.* The actor enters his account |
+| Basic Flow | *1.* The actor chooses to log in to his account <br> *2.* The actor enters his mail and password <br> *3.* The system validates the mail and password<br> *4.* The system enables the user to enter his account <br>*5.* The actor enters his account |
 | Exception Flow | *3a.* The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
 | Postcondition | The actor enters his account | 
+
+| Name | Share a Post|
+| --- | --- |
+| Brief Description | The  Advertiser User shares a post on waste-food platform. |
+| Actors | Advertiser User|
+| Preconditions | The Advertiser User already has an account |
+| Basic Flow | *1.* The user chooses to log in to their account on the food-sharing platform. <br> *2.* The user enters their email and password. <br> *3.* The system validates the entered email and password. <br> *4.* Upon successful validation, the system enables the user to access their account. <br> *5.* The user enters their account on the food-sharing platform. |
+| Exception Flow | *3a.* The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
+| Postcondition | The actor enters his account |
+
+| Name | Login|
+| --- | --- |
+| Brief Description | The actor logs in to his account |
+| Actors | Admin, Advertiser User|
+| Preconditions | The actor already has an account |
+| Basic Flow | *1.* The actor chooses to log in to his account <br> *2.* The actor enters his mail and password <br> *3.* The system validates the mail and password<br> *4.* The system enables the user to enter his account <br>*5.* The actor enters his account |
+| Exception Flow | *3a.* The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
+| Postcondition | The actor enters his account |
+
+| Name | Login|
+| --- | --- |
+| Brief Description | The actor logs in to his account |
+| Actors | Admin, Advertiser User|
+| Preconditions | The actor already has an account |
+| Basic Flow | *1.* The actor chooses to log in to his account <br> *2.* The actor enters his mail and password <br> *3.* The system validates the mail and password<br> *4.* The system enables the user to enter his account <br>*5.* The actor enters his account |
+| Exception Flow | *3a.* The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
+| Postcondition | The actor enters his account |
