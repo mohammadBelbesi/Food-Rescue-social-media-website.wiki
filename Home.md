@@ -25,6 +25,8 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 1. The user can Rate the advertiser.
 1. The user can Rate the food.
 1. The user can earn points on food advertising Posts.
+[waste-food-diagram.pdf](https://github.com/mohammadBelbesi/waste-food-website/files/14043591/waste-food-diagram.pdf)
+
 
 ### Non functional requirements
 1. The website is available 24/7.
