@@ -32,5 +32,5 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 1. The site supports dark mode.
 1. The site is intended for ages 18 to 65.
 
-(https://github.com/mohammadBelbesi/waste-food-website/files/14043591/waste-food-diagram.pdf)
+[waste-food-diagram.pdf](https://github.com/mohammadBelbesi/waste-food-website/files/14043627/waste-food-diagram.pdf)
 ![waste-food-diagram](https://github.com/mohammadBelbesi/waste-food-website/assets/118477016/63bc8ff4-bb47-4522-92d0-fd33255a7217)
