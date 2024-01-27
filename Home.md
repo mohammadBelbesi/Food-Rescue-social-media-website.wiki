@@ -72,3 +72,14 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Basic Flow | *1.* The user view posts by navigates and scrolling down. <br> *2.* The user choose to view the user profile of a specific post owner. <br> *3.* The user click on the profile picture of the post owner. <br> *4.* The system displays information about the selected user, such as their bio, posts, and sharing history. |
 | Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "View Profiles" section. <br> |
 | Postcondition | The user successfully views profiles of other users in the platform, gaining insights into their activities, posts, and sharing history. |
+
+| Name | View Food Points Map |
+| --- | --- |
+| Brief Description | The user can to open the map and to see all the locations of the waste food close to him. |
+| Actors | Advertiser User |
+| Preconditions | The user is registered and logged into the food-sharing platform, and open the map |
+| Basic Flow | *1.* The user click the map button.<br> *2.* the map will open and the user can to see all locations.<br> *3.* The user can to click at location point at map and can to go the post of the food.<br>|
+| Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "View Food Points Map" section. <br> |
+| Postcondition | The user successfully can to views in food points map and to go to and contact the publishers of the post in his area.|
+
+
