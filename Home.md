@@ -78,7 +78,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Name | View Food Points Map |
 | --- | --- |
 | Brief Description | The user can to open the map and to see all the locations of the waste food close to him. |
-| Actors | Advertiser User |
+| Actors | User |
 | Preconditions | The user is registered and logged into the food-sharing platform, and open the map |
 | Basic Flow | *1.* The user click the map button.<br> *2.* the map will open and the user can to see all locations.<br> *3.* The user can to click at location point at map and can to go the post of the food.<br>|
 | Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "View Food Points Map" section. <br> |
@@ -88,10 +88,31 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Name | Messaging advertisers |
 | --- | --- |
 | Brief Description | The user can to send a message to advertisers and to accept more info about the his post |
-| Actors | Advertiser User |
+| Actors | User |
 | Preconditions | The user is registered and logged into the food-sharing platform. |
 | Basic Flow | *1.* The user see a post. <br> *2.* The user click to the advertiser and will open new chat.<br> *3.* The user write a message and click "send".<br>|
-| Alternative Flows |*1.* The user click the map button.<br> *2.* the map will open and the user can to see all locations.<br> *3.* The user can to click at location point at map and can to go the post of the food.<br> *4.* *2.* The user click to the advertiser and will open new chat.<br> *3.* The user write a message and click "send".<br>|
+| Alternative Flows |*1.* The user click the map button.<br> *2.* the map will open and the user can to see all locations.<br> *3.* The user can to click at location point at map and can to go the post of the food.<br> *4.* The user click to the advertiser and will open new chat.<br> *3.* The user write a message and click "send".<br>|
 | Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "Messaging advertisers" section. <br> |
 | Postcondition | The user will be able to have a converstaion. and to get more info about the post.|
+
+
+| name | Rating advertisers |
+| --- | --- |
+| Brief Description | The user can to rating advertisers 1-5 stars |
+| Actors | User |
+| Preconditions | The user is registered and logged into the food-sharing platform. |
+| Basic Flow | *1.* The user see a post. <br> *2.* The user click to the advertiser.<br> *3.* The user can to rating advertisers 1-5 stars.<br>|
+| Alternative Flows |*1.* The user can do a search with name of the a else user and to rating 1-5 stars. <br>|
+| Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "Rating advertisers" section. <br> |
+| Postcondition | The rating of advertisers rise/fail.|
+
+
+| name | Earn points |
+| --- | --- |
+| Brief Description | The platform reward to share food in posts and therefore, the users will be able to recive a point for publishing posts|
+| Actors | User |
+| Preconditions | The user is registered and logged into the food-sharing platform |
+| Basic Flow | *1.* The user share food at a post. <br>|
+| Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "Earn points" section. <br> |
+| Postcondition | The user recive 3 point to profile and it apear in on his profie|
 
