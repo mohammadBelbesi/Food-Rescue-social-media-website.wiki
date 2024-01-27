@@ -38,7 +38,6 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 ### Use Case Templets
 
-<br> 
 | Name | Login|
 | --- | --- |
 | Brief Description | The actor logs in to his account |
@@ -48,7 +47,6 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Exception Flow | *3a.* The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
 | Postcondition | The actor enters his account | 
 
-<br>
 | Name | Share a Post|
 | --- | --- |
 | Brief Description | The  Advertiser User shares a post in the platform. |
@@ -58,7 +56,6 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Exception Flow | *9a.* The Advertiser User didn't upload pictures for the food <br> -The system informs the Advertiser User and doesn’t allow him to share the post|
 | Postcondition | The Advertiser User can see his post in home page and in his profile page|
 
-<br>
 | Name | view Posts|
 | --- | --- |
 | Brief Description | The actor views posts on the platform to discover available sharing food. |
@@ -68,7 +65,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Exception Flow | *2a.* If the user is not logged in, prompt them to log in before allowing access to the "View Posts" section. <br> *4a.* If there are technical issues (e.g., server error), notify the user and provide guidance. |
 | Postcondition | The user successfully views a feed of posts containing information about surplus food items in the platform. The user can also access detailed information about specific surplus food items.|
 
-<br>
+
 | Name | View Profiles|
 | --- | --- |
 | Brief Description | The actor views profiles of other users in the platform to know more about them. |
@@ -78,7 +75,6 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "View Profiles" section. <br> |
 | Postcondition | The user successfully views profiles of other users in the platform, gaining insights into their activities, posts, and sharing history. |
 
-<br>
 | Name | View Food Points Map |
 | --- | --- |
 | Brief Description | The user can to open the map and to see all the locations of the waste food close to him. |
