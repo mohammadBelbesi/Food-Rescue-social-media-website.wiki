@@ -98,13 +98,13 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 | name | Rating advertisers |
 | --- | --- |
-| Brief Description | The user can to rating advertisers 1-5 stars |
+| Brief Description | The user can to rating else users by 1-5 stars |
 | Actors | User |
 | Preconditions | The user is registered and logged into the food-sharing platform. |
 | Basic Flow | *1.* The user see a post. <br> *2.* The user click to the advertiser.<br> *3.* The user can to rating advertisers 1-5 stars.<br>|
 | Alternative Flows |*1.* The user can do a search with name of the a else user and to rating 1-5 stars. <br>|
 | Exception Flow | If the user is not logged in, prompt them to log in before allowing access to the "Rating advertisers" section. <br> |
-| Postcondition | The rating of advertisers rise/fail.|
+| Postcondition | The rating of users rise/fail.|
 
 
 | name | Earn points |
