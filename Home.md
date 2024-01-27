@@ -36,7 +36,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 ### [waste-food-UML-diagram](https://github.com/mohammadBelbesi/waste-food-website/files/14043627/waste-food-diagram.pdf)
 ![waste-food-diagram](https://github.com/mohammadBelbesi/waste-food-website/assets/118477016/63bc8ff4-bb47-4522-92d0-fd33255a7217)
 
-### Use Case Templets
+## Use Case Templets
 
 | Name | Login|
 | --- | --- |
@@ -56,7 +56,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Exception Flow | *9a.* The Advertiser User didn't upload pictures for the food <br> -The system informs the Advertiser User and doesn’t allow him to share the post|
 | Postcondition | The Advertiser User can see his post in home page and in his profile page|
 
-| Name | view Posts|
+| Name | View Posts|
 | --- | --- |
 | Brief Description | The actor views posts on the platform to discover available sharing food. |
 | Actors | Advertiser User |
@@ -84,4 +84,14 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "View Food Points Map" section. <br> |
 | Postcondition | The user successfully can to views in food points map and to go to and contact the publishers of the post in his area.|
 
+
+| Name | Messaging advertisers |
+| --- | --- |
+| Brief Description | The user can to send a message to advertisers and to accept more info about the his post |
+| Actors | Advertiser User |
+| Preconditions | The user is registered and logged into the food-sharing platform. |
+| Basic Flow | *1.* The user see a post. <br> *2.* The user click to the advertiser and will open new chat.<br> *3.* The user write a message and click "send".<br>|
+| Alternative Flows |*1.* The user click the map button.<br> *2.* the map will open and the user can to see all locations.<br> *3.* The user can to click at location point at map and can to go the post of the food.<br> *4.* *2.* The user click to the advertiser and will open new chat.<br> *3.* The user write a message and click "send".<br>|
+| Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "Messaging advertisers" section. <br> |
+| Postcondition | The user will be able to have a converstaion. and to get more info about the post.|
 
