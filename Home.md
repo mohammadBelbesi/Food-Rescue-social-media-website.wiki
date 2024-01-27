@@ -81,7 +81,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Actors | User |
 | Preconditions | The user is registered and logged into the food-sharing platform, and open the map |
 | Basic Flow | *1.* The user click the map button.<br> *2.* the map will open and the user can to see all locations.<br> *3.* The user can to click at location point at map and can to go the post of the food.<br>|
-| Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "View Food Points Map" section. <br> |
+| Exception Flow | If the user is not logged in, prompt them to log in before allowing access to the "View Food Points Map" section. <br> |
 | Postcondition | The user successfully can to views in food points map and to go to and contact the publishers of the post in his area.|
 
 
@@ -92,7 +92,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Preconditions | The user is registered and logged into the food-sharing platform. |
 | Basic Flow | *1.* The user see a post. <br> *2.* The user click to the advertiser and will open new chat.<br> *3.* The user write a message and click "send".<br>|
 | Alternative Flows |*1.* The user click the map button.<br> *2.* the map will open and the user can to see all locations.<br> *3.* The user can to click at location point at map and can to go the post of the food.<br> *4.* The user click to the advertiser and will open new chat.<br> *3.* The user write a message and click "send".<br>|
-| Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "Messaging advertisers" section. <br> |
+| Exception Flow | If the user is not logged in, prompt them to log in before allowing access to the "Messaging advertisers" section. <br> |
 | Postcondition | The user will be able to have a converstaion. and to get more info about the post.|
 
 
@@ -103,7 +103,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Preconditions | The user is registered and logged into the food-sharing platform. |
 | Basic Flow | *1.* The user see a post. <br> *2.* The user click to the advertiser.<br> *3.* The user can to rating advertisers 1-5 stars.<br>|
 | Alternative Flows |*1.* The user can do a search with name of the a else user and to rating 1-5 stars. <br>|
-| Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "Rating advertisers" section. <br> |
+| Exception Flow | If the user is not logged in, prompt them to log in before allowing access to the "Rating advertisers" section. <br> |
 | Postcondition | The rating of advertisers rise/fail.|
 
 
@@ -113,6 +113,6 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Actors | User |
 | Preconditions | The user is registered and logged into the food-sharing platform |
 | Basic Flow | *1.* The user share food at a post. <br>|
-| Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "Earn points" section. <br> |
+| Exception Flow | If the user is not logged in, prompt them to log in before allowing access to the "Earn points" section. <br> |
 | Postcondition | The user recive 3 point to profile and it apear in on his profie|
 
