@@ -41,7 +41,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Name | Login|
 | --- | --- |
 | Brief Description | The actor logs in to his account |
-| Actors | Admin, Advertiser User |
+| Actors | Admin, User |
 | Preconditions | The actor already has an account |
 | Basic Flow | *1.* The actor chooses to log in to his account <br> *2.* The actor enters his mail and password <br> *3.* The system validates the mail and password<br> *4.* The system enables the user to enter his account <br>*5.* The actor enters his account |
 | Exception Flow | *3a.* The actor enters an incorrect username or password <br> -The system informs the actor and doesn’t allow the actor to proceed |
@@ -59,8 +59,8 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Name | View Posts|
 | --- | --- |
 | Brief Description | The actor views posts on the platform to discover available sharing food. |
-| Actors | Advertiser User |
-| Preconditions | The Advertiser User already logged into his account |
+| Actors | User |
+| Preconditions | The User already logged into his account |
 | Basic Flow | *1.* The user navigates to the "View Posts" section in the platform. <br> *2.* The system retrieves and displays a feed of posts containing information about available surplus food. <br> *3.* The user scrolls through the posts to browse available food options. <br> *4.* The user clicks on a specific post to view detailed information about the surplus food. <br> *5.* The system displays detailed information about the selected surplus food item. |
 | Exception Flow | *2a.* If the user is not logged in, prompt them to log in before allowing access to the "View Posts" section. <br> *4a.* If there are technical issues (e.g., server error), notify the user and provide guidance. |
 | Postcondition | The user successfully views a feed of posts containing information about surplus food items in the platform. The user can also access detailed information about specific surplus food items.|
@@ -69,7 +69,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 | Name | View Profiles|
 | --- | --- |
 | Brief Description | The actor views profiles of other users in the platform to know more about them. |
-| Actors | Advertiser User |
+| Actors | User |
 | Preconditions | The user is registered and logged into the food-sharing platform. |
 | Basic Flow | *1.* The user view posts by navigates and scrolling down. <br> *2.* The user choose to view the user profile of a specific post owner. <br> *3.* The user click on the profile picture of the post owner. <br> *4.* The system displays information about the selected user, such as their bio, posts, and sharing history. |
 | Exception Flow | *3a.* If the user is not logged in, prompt them to log in before allowing access to the "View Profiles" section. <br> |
