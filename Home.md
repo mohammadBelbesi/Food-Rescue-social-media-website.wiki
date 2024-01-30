@@ -77,7 +77,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 | Name | View Food Points Map |
 | --- | --- |
-| Brief Description | The user can open the map and see all the locations of the waste food that is near him. |
+| Brief Description | The user can open the map and see all the locations of the posts food that is near to him. |
 | Actors | User |
 | Preconditions | The user is registered and logged into the food-sharing platform, and open the map |
 | Basic Flow | *1.* The user clicks the map button.<br> *2.* the map will open and the user will be able to see all the locations.<br> *3.* The user can click at a location point on the map and can go to the post of the food.<br>|
@@ -87,7 +87,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 | Name | Messaging advertisers |
 | --- | --- |
-| Brief Description | The user can send a message to advertiser to get more info about the his post |
+| Brief Description | The user can send a message to advertiser to get more info about his post |
 | Actors | User |
 | Preconditions | The user is registered and logged into the food-sharing platform. |
 | Basic Flow | *1.* The user sees a post. <br> *2.* The user clicks the advertiser and it will open new chat.<br> *3.* The user will write a message and click "send".<br>|
@@ -98,7 +98,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 | name | Rating advertisers |
 | --- | --- |
-| Brief Description | The user can rate other users by 1-5 stars |
+| Brief Description | The user can rate other users from 1 to 5 stars |
 | Actors | User |
 | Preconditions | The user is registered and logged into the food-sharing platform. |
 | Basic Flow | *1.* The user sees a post. <br> *2.* The user clicks the advertiser.<br> *3.* The user can rate advertisers 1-5 stars.<br>|
@@ -109,7 +109,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 
 | name | Earn points |
 | --- | --- |
-| Brief Description | The platform encourages to share food in posts and therefore, the users will be able to recive a point for publishing posts|
+| Brief Description | The platform encourages to share food posts by users and therefore, the users receive points for publishing posts|
 | Actors | User |
 | Preconditions | The user is registered and logged into the food-sharing platform |
 | Basic Flow | *1.* The user shares food in a post. <br>|
