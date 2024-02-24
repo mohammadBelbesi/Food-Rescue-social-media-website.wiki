@@ -10,6 +10,6 @@
 # Web square view home page
 ![web-square-view-home-page](https://github.com/mohammadBelbesi/Food-Rescue-social-media-website/assets/118477016/02b59a63-d472-43f8-b527-34358770ad7a)
 # Web profile page
-![web-profile-page](https://github.com/mohammadBelbesi/Food-Rescue-social-media-website/assets/118477016/0b3ba7bb-0376-45ea-a24c-ce45ed03da16)
+![web-profile-page](https://github.com/mohammadBelbesi/Food-Rescue-social-media-website/assets/118477016/0bfe30f9-9f53-4280-a726-e811ae063bd0)
 # Web chat page
 ![web-chat-page](https://github.com/mohammadBelbesi/Food-Rescue-social-media-website/assets/118477016/277cf097-3531-4e34-9b41-c5c91f44db2a)
