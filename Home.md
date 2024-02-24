@@ -1,4 +1,4 @@
-Welcome to the waste-food-website wiki!
+Welcome to the Food Rescue social media website wiki!
 # introduction to our project
 ## A brief description of the problem
 In 2021, about 37% of the food in Israel worth NIS 21.3 billion was thrown into the trash, about half of which is edible.
