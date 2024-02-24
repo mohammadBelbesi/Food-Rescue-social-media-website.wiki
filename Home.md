@@ -33,8 +33,9 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 1. The site is intended for ages 18 to 65.
 
 ## System Design Specifications (SDS)
-### [Food-Rescue-social-platform-Project-UML.pdf](https://github.com/mohammadBelbesi/waste-food-website/files/14394517/Food-Rescue-social-platform-Project-UML.pdf)
-![Food-Rescue-social-platform-Project-UML](https://github.com/mohammadBelbesi/waste-food-website/assets/118477016/1802f1bf-551d-4e25-be6e-ff228f7b5ffd)
+### [Food-Rescue-social-platform-Project-UML.pdf](https://github.com/mohammadBelbesi/Food-Rescue-social-media-website/files/14394597/Food-Rescue-social-platform-Project-UML.pdf)
+![Food-Rescue-social-platform-Project-UML](https://github.com/mohammadBelbesi/Food-Rescue-social-media-website/assets/118477016/25d75bdd-0daf-4dd8-96db-ad398129e8be)
+
 
 ## Use Case Templets
 
